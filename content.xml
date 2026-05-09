@@ -1,0 +1,1636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509191621NXXAW7</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605091916213J2P9P</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>BONJOUR LES AMIS!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ANA VARAS ALONSO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value> En esta situación de aprendizaje iniciamos al alumnado en el aprendizaje del francés, partiendo de los símbolos y cultura francesa, aprendiendo el vocabulario básico para presentarse y poder mantener una conversación inicial con una persona francófona.Nuestra tarea final consistirá en presentarnos y dialogar con alumnos franco españoles del colegio español de París.
+</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>fr</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778341163250</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778174422507-lkmsb2d0v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>BONJOUR LES AMIS!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>BONJOUR LES AMIS!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174422507-lkmsb2d0v</odePageId>
+      <odeBlockId>block-1778177458544-y3tcm3ekl</odeBlockId>
+      <blockName>Qué país está escondido?</blockName>
+      <iconName>piece</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174422507-lkmsb2d0v</odePageId>
+          <odeBlockId>block-1778177458544-y3tcm3ekl</odeBlockId>
+          <odeIdeviceId>idevice-1778177458541-0jgrwcwm4</odeIdeviceId>
+          <odeIdeviceTypeName>puzzle</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="puzzle-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1778177458541-0jgrwcwm4" data-evaluationb="false" data-evaluationid="c001db2f-daa7-41c0-a21e-a6b1bf4a7f54"></div><div class="puzzle-feedback-game"></div><div class="puzzle-instructions"><h1><em>Construye el puzzle</em></h1></div><div class="puzzle-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C2%E7%E8%E8%FE%F7%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%FA%A3%AC%AE%F7%FF%AC%D1%FD%FC%E1%E6%E0%E7%EB%F7%B2%F7%FE%B2%E2%E7%E8%E8%FE%F7%AE%BD%F7%FF%AC%AE%BD%FA%A3%AC%B0%BE%B0%E0%F3%FC%F6%FD%FF%C2%E7%E8%E8%FE%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E2%E7%E8%E8%FE%F7%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E0%FD%E5%E1%B0%A8%A0%BE%B0%F1%FD%FE%E7%FF%FC%E1%B0%A8%A0%BE%B0%E1%FA%FD%E5%DB%FF%F3%F5%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%DC%E7%FF%F0%F7%E0%B0%A8%F4%F3%FE%E1%F7%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%D6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%D1%FE%E7%F7%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%F0%FE%FD%F0%A8%F3%E2%E2%A8%BD%BD%FE%FD%F1%F3%FE%FA%FD%E1%E6%BD%A7%A0%A1%A5%A3%A1%A5%F1%BF%AB%F6%A7%F0%BF%A6%F0%F1%A7%BF%AA%A7%F7%F7%BF%A7%A6%A1%F0%F6%A3%A1%F3%A5%F1%F3%A1%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F1%FE%E7%F7%B0%A8%B0%B0%BE%B0%E1%FA%FD%E5%C6%FB%FF%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%D3%E6%E6%F7%FF%E2%E1%B0%A8%F4%F3%FE%E1%F7%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F1%A2%A2%A3%F6%F0%A0%F4%BF%F6%F3%F3%A5%BF%A6%A3%F1%A2%BF%F3%A0%A3%F7%BF%F3%A4%F0%A3%F0%F4%A6%F3%A5%F4%A7%A6%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AA%A3%A5%A5%A6%A7%AA%A7%A6%A3%BF%A2%F8%F5%E0%E5%F1%E5%FF%A6%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%C1%E7%F0%FF%FB%E6%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B0%D1%FD%FD%FE%B3%B2%C6%FA%F7%B2%F1%FE%E7%F7%B2%FB%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D3%F1%F1%F7%E1%E1%B2%F1%FD%F6%F7%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%C2%FE%F3%EB%B2%D3%F5%F3%FB%FC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%D1%FE%FB%F1%F9%B2%FA%F7%E0%F7%B2%E6%FD%B2%E2%FE%F3%EB%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%DA%FB%E6%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C5%F7%FB%F5%FA%E6%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F7%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%D7%EA%FB%E6%B2%D4%E7%FE%FE%B2%C1%F1%E0%F7%F7%FC%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DC%E7%FF%F0%F7%E0%B2%FD%F4%B2%E3%E7%F7%E1%E6%FB%FD%FC%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%DC%FD%B2%E2%FB%F1%E6%E7%E0%F7%B2%E3%E7%F7%E1%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B0%D1%FD%FD%FE%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B0%C0%FB%F5%FA%E6%B3%B2%EE%B2%D7%EA%F1%F7%FE%FE%F7%FC%E6%B3%B2%EE%B2%D5%E0%F7%F3%E6%B3%B2%EE%B2%C4%F7%E0%EB%B2%F5%FD%FD%F6%B3%B2%EE%B2%C2%F7%E0%F4%F7%F1%E6%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B0%DB%E6%B2%E5%F3%E1%B2%FC%FD%E6%B2%E6%FA%F3%E6%B3%B2%EE%B2%DB%FC%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%DC%FD%E6%B2%F1%FD%E0%E0%F7%F1%E6%B3%B2%EE%B2%C1%FD%E0%E0%EB%B3%B2%EE%B2%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%CB%FD%E7%B2%FC%F7%F7%F6%B2%F3%E6%B2%FE%F7%F3%E1%E6%B2%B7%E1%B7%B2%FD%F4%B2%F1%FD%E0%E0%F7%F1%E6%B2%F3%FC%E1%E5%F7%E0%E1%B2%E6%FD%B2%F5%F7%E6%B2%E6%FA%F7%B2%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%BC%B2%C2%FE%F7%F3%E1%F7%B2%E6%E0%EB%B2%F3%F5%F3%FB%FC%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%C2%FE%F7%F3%E1%F7%B2%E1%E6%F3%E0%E6%B2%E6%FA%F7%B2%F5%F3%FF%F7%B2%F0%F7%F4%FD%E0%F7%B2%E1%F3%E4%FB%FC%F5%B2%EB%FD%E7%E0%B2%E1%F1%FD%E0%F7%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%C6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F1%F3%FC%B5%E6%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F0%F7%F1%F3%E7%E1%F7%B2%E6%FA%FB%E1%B2%E2%F3%F5%F7%B2%FB%E1%B2%FC%FD%E6%B2%E2%F3%E0%E6%B2%FD%F4%B2%F3%B2%C1%D1%DD%C0%DF%B2%E2%F3%F1%F9%F3%F5%F7%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%FD%FC%F1%F7%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E1%F3%E4%F7%B2%FD%FC%F1%F7%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FA%FD%E0%E1%FA%FB%E2%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B2%CB%FD%E7%B2%F1%F3%FC%B2%FD%FC%FE%EB%B2%E2%FE%F3%EB%B2%FD%FC%F1%F7%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%CB%FD%E7%E0%B2%E1%F1%FD%E0%F7%B2%E5%FB%FE%FE%B2%F0%F7%B2%F3%E7%E6%FD%FF%F3%E6%FB%F1%F3%FE%FE%EB%B2%E1%F3%E4%F7%F6%B2%F3%F4%E6%F7%E0%B2%F7%F3%F1%FA%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%E1%F3%E4%F7%B2%E6%FA%F7%B2%E1%F1%FD%E0%F7%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%C6%FA%F7%B2%FE%F3%E1%E6%B2%E1%F1%FD%E0%F7%B2%E1%F3%E4%F7%F6%B2%FB%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%FD%E7%B2%FA%F3%E4%F7%B2%F3%FE%E0%F7%F3%F6%EB%B2%F6%FD%FC%F7%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%CB%FD%E7%B2%F1%F3%FC%B2%F6%FD%B2%E6%FA%FB%E1%B2%F3%F1%E6%FB%E4%FB%E6%EB%B2%F3%E1%B2%FF%F3%FC%EB%B2%E6%FB%FF%F7%E1%B2%F3%E1%B2%EB%FD%E7%B2%E5%F3%FC%E6%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%FE%FD%E1%F7%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%DD%E4%F7%E0%B0%A8%B0%C6%FB%FF%F7%B2%FB%E1%B2%E7%E2%B0%BE%B0%FF%F5%E1%D3%FE%FE%C2%E7%E8%E8%FE%F7%E1%B0%A8%B0%CB%FD%E7%B2%F1%FD%FF%E2%FE%F7%E6%F7%F6%B2%F3%FE%FE%B2%E6%FA%F7%B2%F3%F1%E6%FB%E4%FB%E6%FB%F7%E1%B3%B0%BE%B0%FF%E1%F5%DC%E7%FF%F0%F7%E0%E1%D3%E6%E6%F7%FF%E2%E1%B0%A8%B0%DC%E7%FF%F0%F7%E0%B2%FD%F4%B2%F3%F1%E6%FB%E4%FB%E6%FB%F7%E1%B2%E6%FD%B2%F0%F7%B2%F1%FD%FF%E2%FE%F7%E6%F7%F6%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E4%FB%E6%FB%F7%E1%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%FB%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%FB%FC%E7%F7%B0%A8%B0%D1%FD%FC%E6%FB%FC%E7%F7%B0%BE%B0%FF%E1%F5%D3%F5%F3%FB%FC%B0%A8%B0%C2%FE%F7%F3%E1%F7%B2%E6%E0%EB%B2%F3%F5%F3%FB%FC%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%DB%FC%F1%FD%FF%E2%FE%F7%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%EB%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%C2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%EB%A8%B2%DC%FD%E6%B2%E2%F3%E1%E1%F7%F6%BC%B2%C1%F1%FD%E0%F7%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%DB%FF%F3%F5%F7%B0%A8%B0%C1%FA%FD%E5%BD%DA%FB%F6%F7%B2%FB%FF%F3%F5%F7%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%DC%E7%FF%F0%F7%E0%E1%B0%A8%B0%C1%FA%FD%E5%BD%DA%FB%F6%F7%B2%FC%E7%FF%F0%F7%E0%E1%B0%BE%B0%FF%E1%F5%D3%E6%E6%F7%FF%E2%E1%DC%E7%FF%F0%F7%E0%E1%B0%A8%B0%DC%E7%FF%F0%F7%E0%B2%FD%F4%B2%F3%E6%E6%F7%FF%E2%E6%E1%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%C2%E7%E8%E8%FE%F7%B0%A8%B0%C6%FB%FF%F7%B2%E1%E2%F7%FC%E6%B0%BE%B0%FF%E1%F5%E1%D1%FD%FF%E2%FE%F7%E6%F7%F6%C2%E7%E8%E8%FE%F7%B0%A8%B0%C2%E7%E8%E8%FE%F7%B2%F1%FD%FF%E2%FE%F7%E6%F7%F6%B0%BE%B0%FF%E1%F5%E1%DC%F7%EA%E6%B0%A8%B0%DC%F7%EA%E6%B0%BE%B0%FF%E1%F5%E1%C0%F7%E2%F7%F3%E6%B0%A8%B0%C0%F7%E2%F7%F3%E6%B0%BE%B0%FF%E1%F5%E1%C6%F7%E0%FF%FB%FC%F3%E6%F7%B0%A8%B0%D4%FB%FC%FB%E1%FA%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C2%E7%E8%E8%FE%F7%B0%EF%EF</div><a href="{{context_path}}/content/resources/francia-mapa-hd.jpg" class="js-hidden puzzle-LinkImagesDef">0</a><div class="puzzle-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>COMENZAMOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>COMENZAMOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+      <odeBlockId>block-1778175517934-zf9vfp6tl</odeBlockId>
+      <blockName>QUÉ SABES DEL TEMA?</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+          <odeBlockId>block-1778175517934-zf9vfp6tl</odeBlockId>
+          <odeIdeviceId>idevice-1778175517932-kybuprr6e</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1778175517932-kybuprr6e" data-evaluationb="false" data-evaluationid="c001db2f-daa7-41c0-a21e-a6b1bf4a7f54"></div>
+            <div id="frmMainContainer-idevice-1778175517932-kybuprr6e" class="form-IDevice" data-id="idevice-1778175517932-kybuprr6e">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Este cuestionario te servirá para reflexionar sobre lo que ya conoces de Francia y ver si te quedan muchas cosas por aprender o no tantas...</p>
+<p>No te preocupes si tus resultados no son de 10 seguro que al final de la unidad lo conseguirás!</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Time per question:</span></strong>
+                        <span id="frmPTime-idevice-1778175517932-kybuprr6e">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1778175517932-kybuprr6e" style="display:none;">
+                      <button  id="frmStartGame-idevice-1778175517932-kybuprr6e" type="button" class="btn btn-primary">Click here to start</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1778175517932-kybuprr6e" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1778175517932-kybuprr6e" > </div>
+                        <div id="frmCover-idevice-1778175517932-kybuprr6e" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1778175517932-kybuprr6e" class="form-results-container inline">
+                        <div id="form-score-idevice-1778175517932-kybuprr6e" class="score-text">Score.</div>
+                        <div id="form-result-test-idevice-1778175517932-kybuprr6e" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1778175517932-kybuprr6e" class="btn btn-primary" type="button" value="Check"
+                            data-id="idevice-1778175517932-kybuprr6e" data-pass-rate="" />
+                        <input id="form-button-reset-idevice-1778175517932-kybuprr6e" type="button" value="Reset"
+                            data-id="idevice-1778175517932-kybuprr6e" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1778175517932-kybuprr6e" class="btn btn-primary" type="button" value="Show answers"
+                            data-id="idevice-1778175517932-kybuprr6e" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer">
+                    <div class="Games-GetScore">
+                        <input id="frmPSendScore-idevice-1778175517932-kybuprr6e" type="button" value="Save score" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175517932-kybuprr6e","evaluation":false,"evaluationID":"c001db2f-daa7-41c0-a21e-a6b1bf4a7f54","repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"The score can't be saved because this page is not part of a SCORM package.","msgYouScore":"You scores is","msgScore":"Score","msgWeight":"Weight","msgYouLastScore":"The last score saved is","msgOnlySaveScore":"You can only save the score once!","msgOnlySave":"You can only save once","msgOnlySaveAuto":"Your score will be saved after each question. You can only play once.","msgSaveAuto":"Your score will be automatically saved after each question.","msgSeveralScore":"You can save the score as many times as you want","msgPlaySeveralTimes":"You can do this activity as many times as you want","msgActityComply":"You have already done this activity.","msgUncompletedActivity":"Incomplete activity","msgSuccessfulActivity":"Activity: Passed. Score: %s","msgUnsuccessfulActivity":"Activity: Not passed. Score: %s","msgTypeGame":"Form","msgStartGame":"Click here to start","msgTime":"Time per question","msgSaveScore":"Save score","msgResult":"Result","msgCheck":"Check","msgReset":"Reset","msgShowAnswers":"Show answers","msgTestResultPass":"Congratulations! You passed the test","msgTestResultNotPass":"Sorry. You failed the test","msgTrueFalseHelp":"Select whether the statement is true or false","msgDropdownHelp":"Choose the correct answer among the options proposed","msgFillHelp":"Fill in the blanks with the appropriate word","msgSingleSelectionHelp":"Multiple choice with only one correct answer","msgMultipleSelectionHelp":"Multiple choice with multiple corrects answers","msgPlayStart":"Click here to start","msgTrue":"True","msgFalse":"False","msgNext":"Next","msgPrevious":"Previous","msgSuggestion":"Suggestion"},"id":"idevice-1778175517932-kybuprr6e","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Este cuestionario te servirá para reflexionar sobre lo que ya conoces de Francia y ver si te quedan muchas cosas por aprender o no tantas...</p>\n<p>No te preocupes si tus resultados no son de 10 seguro que al final de la unidad lo conseguirás!</p>","questionsData":[{"id":"1778176414188-LPX2B","activityType":"selection","baseText":"<p>Conozco dos símbolos de Francia</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"No lo sé"],[false,"Me suena"],[true,"Lo sé y puedo explicarlo"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1778176731547-D4C7T","activityType":"selection","baseText":"<p>Conozco un saludo en francés</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"No lo sé"],[false,"Me suena"],[true,"Lo sé y puedo decirlo"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1778176845869-35USW","activityType":"selection","baseText":"<p>Puedo decir mi nombre, mi edad, mi nacionalidad, donde vivo y mis gustos en francés</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"No lo sé"],[false,"Me suena"],[true,"Lo sé y puedo decirlo"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1778340337773-W9XOY","activityType":"selection","baseText":"<p>Sé una despedida en francés</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"No lo sé"],[false,"Me suena"],[true,"Lo sé y sé decirlo"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"passRate":5,"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+      <odeBlockId>block-1778222985852-l9o5a71qp</odeBlockId>
+      <blockName>Comenzamos</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+          <odeBlockId>block-1778222985852-l9o5a71qp</odeBlockId>
+          <odeIdeviceId>idevice-1778222985847-brb2c8o80</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos!</p>
+<p>En este primer tema vamos a introducirnos en la cultura francesa poquito a poco. Con las distintas actividades serás capaz de presentarte y tener una conversación inicial con personas francófonas.</p>
+<p>Al final de esta unidad conocerás a los alumnos del colegio español de París y podrás dar distintas informaciones sobre ti, ayudándote de una presentación que anteriormente habrás realizado con Canva.</p>
+<p>Aquí tienes el recorrido que vamos a seguir hasta nuestra tarea final, puedes consultarlo cuando quieras.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778222985847-brb2c8o80","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos!</p>\n<p>En este primer tema vamos a introducirnos en la cultura francesa poquito a poco. Con las distintas actividades serás capaz de presentarte y tener una conversación inicial con personas francófonas.</p>\n<p>Al final de esta unidad conocerás a los alumnos del colegio español de París y podrás dar distintas informaciones sobre ti, ayudándote de una presentación que anteriormente habrás realizado con Canva.</p>\n<p>Aquí tienes el recorrido que vamos a seguir hasta nuestra tarea final, puedes consultarlo cuando quieras.</p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+      <odeBlockId>block-1778237669579-wztx24i2h</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName>diary_alt</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174497434-rwnw57jrl</odePageId>
+          <odeBlockId>block-1778237669579-wztx24i2h</odeBlockId>
+          <odeIdeviceId>idevice-1778237669574-6tjhzwfjg</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/avaralo924/como-trabajaremos-bonjour-les-amis-7veveklsaoavlslh" size="3" width="600" height="500" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">Unable to display an iframe loaded over HTTP on a website that uses HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>TU MAPA DE RUTA: Guía Didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TU MAPA DE RUTA: Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+      <odeBlockId>block-1778239144976-b7rhzk5p4</odeBlockId>
+      <blockName>CARACTERÍSTICAS DE LA SITUACIÓN DE APRENDIZAJE</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+          <odeBlockId>block-1778239144976-b7rhzk5p4</odeBlockId>
+          <odeIdeviceId>idevice-1778239144972-5rhuxor5m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título: BONJOUR LES AMIS!</strong></p>
+<p><br /></p>
+<p><br /><strong>Centro de interés:</strong> Identidad personal e interacción social.</p>
+<p><br /></p>
+<p><br /><strong>Nivel:</strong> 5° de primaria</p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Temporalización:</strong> SEPTIEMBRE-OCTUBRE (7 SEMANAS)</p>
+<p><br /></p>
+<p><br /><strong>Materias implicadas:</strong> Francés, Ed.Artística </p>
+<p><br /></p>
+<p><br /><strong>Idioma:</strong> Francés</p>
+<p><br /><strong>Descripción:</strong> En esta situación de aprendizaje iniciamos al alumnado en el aprendizaje del francés, partiendo de los símbolos y cultura francesa, aprendiendo el vocabulario básico para presentarse y poder mantener una conversación inicial con una persona francófona. Y poder realizar nuestra tarea final, presentarnos y dialogar con alumnos franco españoles del colegio español de París.</p>
+<p><br /><strong>Justificación:</strong> Esta SITUACIÓN DE APRENDIZAJE permitirá desarrollar una Tarea Final principalmente comunicativa, basada en los principios DUA, utilizando las TIC, trabajando la creatividad, el trabajo en grupo, y los objetivos y retos del siglo XXI, fomentando la cohesión de los sistemas educativos europeos.</p>
+<p>Durante todo este proceso el alumnado experimentará variedad de sentimientos y emociones propias al enfrentarse a nuevos desafíos y toma de decisiones que les ayudará a comprender sus intereses y preferencias.</p>
+<p>Se utilizarán herramientas digitales y metodologías que garanticen el acceso a la información, a un aprendizaje accesible, adaptado, y motivador centrado en las características y necesidades del alumnado. También se tendrán en cuenta todas las medidas de atención a la diversidad que se consideren necesarias. La propuesta planteada permitirá a los alumnos adquirir nuevos conocimientos a través de la experimentación, reflexión y aplicación de lo aprendido en situaciones significativas para ellos y ellas. </p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778239144972-5rhuxor5m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título: BONJOUR LES AMIS!</strong></p>\n<p><br /></p>\n<p><br /><strong>Centro de interés:</strong> Identidad personal e interacción social.</p>\n<p><br /></p>\n<p><br /><strong>Nivel:</strong> 5° de primaria</p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Temporalización:</strong> SEPTIEMBRE-OCTUBRE (7 SEMANAS)</p>\n<p><br /></p>\n<p><br /><strong>Materias implicadas:</strong> Francés, Ed.Artística </p>\n<p><br /></p>\n<p><br /><strong>Idioma:</strong> Francés</p>\n<p><br /><strong>Descripción:</strong> En esta situación de aprendizaje iniciamos al alumnado en el aprendizaje del francés, partiendo de los símbolos y cultura francesa, aprendiendo el vocabulario básico para presentarse y poder mantener una conversación inicial con una persona francófona. Y poder realizar nuestra tarea final, presentarnos y dialogar con alumnos franco españoles del colegio español de París.</p>\n<p><br /><strong>Justificación:</strong> Esta SITUACIÓN DE APRENDIZAJE permitirá desarrollar una Tarea Final principalmente comunicativa, basada en los principios DUA, utilizando las TIC, trabajando la creatividad, el trabajo en grupo, y los objetivos y retos del siglo XXI, fomentando la cohesión de los sistemas educativos europeos.</p>\n<p>Durante todo este proceso el alumnado experimentará variedad de sentimientos y emociones propias al enfrentarse a nuevos desafíos y toma de decisiones que les ayudará a comprender sus intereses y preferencias.</p>\n<p>Se utilizarán herramientas digitales y metodologías que garanticen el acceso a la información, a un aprendizaje accesible, adaptado, y motivador centrado en las características y necesidades del alumnado. También se tendrán en cuenta todas las medidas de atención a la diversidad que se consideren necesarias. La propuesta planteada permitirá a los alumnos adquirir nuevos conocimientos a través de la experimentación, reflexión y aplicación de lo aprendido en situaciones significativas para ellos y ellas. </p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+      <odeBlockId>block-1778239393180-3oufji2t2</odeBlockId>
+      <blockName>RETOS Y LOGROS. Qué se espera de ti?</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+          <odeBlockId>block-1778239393180-3oufji2t2</odeBlockId>
+          <odeIdeviceId>idevice-1778239393179-kjkeb070v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado encontrarás una guía que te ayudará a saber qué actividades vamos a realizar y qué criterios de evaluación se tendrán en cuenta para valorar tu trabajo.</p>
+<p>En este documento se recogen las actividades que realizarás relacionandolas con:</p>
+<p>- Los criterios de evaluación</p>
+<p>- Agrupamientos</p>
+<p>-Tiempo de realización</p>
+<p>- Herramientas y recursos que utilizarás.</p>
+<p>En el siguiente enlace lo encontrarás todo:</p>
+<p><a href="https://docs.google.com/document/d/1LodOPI4G0NzJmTYB_I-wunbTRkVOdgjjcbcUtAukF5Q/edit?usp=sharing">https://docs.google.com/document/d/1LodOPI4G0NzJmTYB_I-wunbTRkVOdgjjcbcUtAukF5Q/edit?usp=sharing</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778239393179-kjkeb070v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado encontrarás una guía que te ayudará a saber qué actividades vamos a realizar y qué criterios de evaluación se tendrán en cuenta para valorar tu trabajo.</p>\n<p>En este documento se recogen las actividades que realizarás relacionandolas con:</p>\n<p>- Los criterios de evaluación</p>\n<p>- Agrupamientos</p>\n<p>-Tiempo de realización</p>\n<p>- Herramientas y recursos que utilizarás.</p>\n<p>En el siguiente enlace lo encontrarás todo:</p>\n<p><a href=\"https://docs.google.com/document/d/1LodOPI4G0NzJmTYB_I-wunbTRkVOdgjjcbcUtAukF5Q/edit?usp=sharing\">https://docs.google.com/document/d/1LodOPI4G0NzJmTYB_I-wunbTRkVOdgjjcbcUtAukF5Q/edit?usp=sharing</a> </p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+      <odeBlockId>block-1778240283811-a9qssqe6g</odeBlockId>
+      <blockName>Mis herramientas secretas</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174643154-b8ug49yfu</odePageId>
+          <odeBlockId>block-1778240283811-a9qssqe6g</odeBlockId>
+          <odeIdeviceId>idevice-1778240283809-7nn5mz1q9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Os comparto mi escritorio personal de Symbaalo donde encontraréis todas las aplicaciones y páginas que suelo utilizar en mi día a día.</p>
+<p>https://www.symbaloo.com/shared/AAAAA_Pt7QYAA41_W3QXZQ==</p>
+<p><img src="{{context_path}}/content/resources/Capture d’écran 2026-05-08 à 13.47.06.png" title="Symbaloo" width="1440" height="719" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778240283809-7nn5mz1q9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Os comparto mi escritorio personal de Symbaalo donde encontraréis todas las aplicaciones y páginas que suelo utilizar en mi día a día.</p>\n<p>https://www.symbaloo.com/shared/AAAAA_Pt7QYAA41_W3QXZQ==</p>\n<p><img src=\"{{context_path}}/content/resources/Capture d’écran 2026-05-08 à 13.47.06.png\" title=\"Symbaloo\" width=\"1440\" height=\"719\" alt=\"\" /><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174679673-73p9av6m1</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>CUIDA TUS DATOS, PROTEGE TUS DERECHO</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CUIDA TUS DATOS, PROTEGE TUS DERECHO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174679673-73p9av6m1</odePageId>
+      <odeBlockId>block-1778257463591-a9aki73x8</odeBlockId>
+      <blockName>CUIDADO!</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174679673-73p9av6m1</odePageId>
+          <odeBlockId>block-1778257463591-a9aki73x8</odeBlockId>
+          <odeIdeviceId>idevice-1778257463589-68t7987mp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta parte de nuestra situación de aprendizaje vas a aprender a cuidarte. En la siguiente infografía podrás ver información importante que deberas tener en cuenta siempre.<img src="{{context_path}}/content/resources/oteccion.jpg" width="1414" height="2000" alt="En esta parte de nuestra situación de aprendizaje vas a aprender a cuidarte. En la siguiente infografía podrás ver información importante que deberas tener en cuenta siempre." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778257463589-68t7987mp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta parte de nuestra situación de aprendizaje vas a aprender a cuidarte. En la siguiente infografía podrás ver información importante que deberas tener en cuenta siempre.<img src=\"{{context_path}}/content/resources/oteccion.jpg\" width=\"1414\" height=\"2000\" alt=\"En esta parte de nuestra situación de aprendizaje vas a aprender a cuidarte. En la siguiente infografía podrás ver información importante que deberas tener en cuenta siempre.\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174784856-t0sgs7xy9</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>NUESTRA TEMA PASO A PASO</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NUESTRA TEMA PASO A PASO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174784856-t0sgs7xy9</odePageId>
+      <odeBlockId>block-1778258318138-rgsx51ymt</odeBlockId>
+      <blockName>PADLET</blockName>
+      <iconName>diary_alt</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174784856-t0sgs7xy9</odePageId>
+          <odeBlockId>block-1778258318138-rgsx51ymt</odeBlockId>
+          <odeIdeviceId>idevice-1778258318136-5hedlt6sp</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/avaralo924/bonjour-les-amis-psj6ltd7cn0b3mk7" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">Unable to display an iframe loaded over HTTP on a website that uses HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174818083-512ts2h9m</odePageId>
+  <odeParentPageId>page-1778174784856-t0sgs7xy9</odeParentPageId>
+  <pageName>Nos motivamos y activamos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nos motivamos y activamos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Nos motivamos y activamos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174818083-512ts2h9m</odePageId>
+      <odeBlockId>block-1778314774642-mi3jmru3f</odeBlockId>
+      <blockName>RUTINAS</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174818083-512ts2h9m</odePageId>
+          <odeBlockId>block-1778314774642-mi3jmru3f</odeBlockId>
+          <odeIdeviceId>idevice-1778314774622-4lqh8zjx6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nuestras sesiones empezarán siempre con una canción de bienvenida (bonjour les enfants) y unas preguntas, las cuales iremos escribiendo en nuestra libreta de preguntas para que diariamente podamos  tener un inicio de sesión en la que podamos dialogar.</p>
+<p>Aquí tenéis la canción</p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/_Hm5T2kEPQY?t=40s" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778314774622-4lqh8zjx6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nuestras sesiones empezarán siempre con una canción de bienvenida (bonjour les enfants) y unas preguntas, las cuales iremos escribiendo en nuestra libreta de preguntas para que diariamente podamos  tener un inicio de sesión en la que podamos dialogar.</p>\n<p>Aquí tenéis la canción</p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/_Hm5T2kEPQY?t=40s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174818083-512ts2h9m</odePageId>
+      <odeBlockId>block-1778315178156-fcjjbjiwd</odeBlockId>
+      <blockName>Les enfants parlent français</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174818083-512ts2h9m</odePageId>
+          <odeBlockId>block-1778315178156-fcjjbjiwd</odeBlockId>
+          <odeIdeviceId>idevice-1778315178154-38s4n9t56</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Veamos cómo un grupo de niños nuevos llegan a un colegio francés y empiezan a presentarse. </p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/y8trQNgkVPk?t=2s" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778315178154-38s4n9t56","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Veamos cómo un grupo de niños nuevos llegan a un colegio francés y empiezan a presentarse. </p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/y8trQNgkVPk?t=2s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174818083-512ts2h9m</odePageId>
+      <odeBlockId>block-1778315802958-u3zwqvplu</odeBlockId>
+      <blockName>Conocemos nuestra tarea final</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174818083-512ts2h9m</odePageId>
+          <odeBlockId>block-1778315802958-u3zwqvplu</odeBlockId>
+          <odeIdeviceId>idevice-1778315802957-yxca1gagg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al final de esta situación de aprendizaje sereis capaces de presentaros al grupo de alumnos de 5° del colegio español de París.</p>
+<p>Vamos a conocer un poco mas sobre este colegio </p>
+<p><a href="https://cefgarcialorca.educacion.es/">https://cefgarcialorca.educacion.es/ </a> </p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778315802957-yxca1gagg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al final de esta situación de aprendizaje sereis capaces de presentaros al grupo de alumnos de 5° del colegio español de París.</p>\n<p>Vamos a conocer un poco mas sobre este colegio </p>\n<p><a href=\"https://cefgarcialorca.educacion.es/\">https://cefgarcialorca.educacion.es/ </a> </p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174818083-512ts2h9m</odePageId>
+      <odeBlockId>block-1778316010717-6bb2mlree</odeBlockId>
+      <blockName>Símbolos de Francia</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174818083-512ts2h9m</odePageId>
+          <odeBlockId>block-1778316010717-6bb2mlree</odeBlockId>
+          <odeIdeviceId>idevice-1778316010716-45d98b5xs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es el momento de investigar y completar la portada de nuestro cuaderno de francés.</p>
+<p>Cómo es la bandera de Francia? y su capital?</p>
+<p>Qué monumentos conoces? Y personajes franceses?</p>
+<p><iframe width="1000" height="500" src="{{context_path}}/content/resources/Couverture des cahiers (1).pdf"></iframe></p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778316010716-45d98b5xs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es el momento de investigar y completar la portada de nuestro cuaderno de francés.</p>\n<p>Cómo es la bandera de Francia? y su capital?</p>\n<p>Qué monumentos conoces? Y personajes franceses?</p>\n<p><iframe width=\"1000\" height=\"500\" src=\"{{context_path}}/content/resources/Couverture des cahiers (1).pdf\"></iframe></p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174843390-ueiqdz47d</odePageId>
+  <odeParentPageId>page-1778174784856-t0sgs7xy9</odeParentPageId>
+  <pageName>Exploramos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Exploramos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174843390-ueiqdz47d</odePageId>
+      <odeBlockId>block-1778318258699-bqdjbryne</odeBlockId>
+      <blockName>Presentación informal</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174843390-ueiqdz47d</odePageId>
+          <odeBlockId>block-1778318258699-bqdjbryne</odeBlockId>
+          <odeIdeviceId>idevice-1778318258690-58xsl0stg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Veamos como podemos hacer una presentación informal</p>
+<p style="text-align: center;"><iframe width="300" height="150" src="https://www.youtube.com/embed/A_C9eD0QNHE?t=4s" allowfullscreen="allowfullscreen"></iframe></p>
+<p style="text-align: center;"></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778318258690-58xsl0stg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Veamos como podemos hacer una presentación informal</p>\n<p style=\"text-align: center;\"><iframe width=\"300\" height=\"150\" src=\"https://www.youtube.com/embed/A_C9eD0QNHE?t=4s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p style=\"text-align: center;\"></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174843390-ueiqdz47d</odePageId>
+      <odeBlockId>block-1778318453714-smx7qtggz</odeBlockId>
+      <blockName>Lectura y representación en parejas</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174843390-ueiqdz47d</odePageId>
+          <odeBlockId>block-1778318453714-smx7qtggz</odeBlockId>
+          <odeIdeviceId>idevice-1778318453712-skq395nvp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Leeréis este diálogo y por parejas lo prepararéis y saldréis a representarlo</p>
+<p style="text-align: center;"></p>
+<p><iframe width="1000" height="500" src="{{context_path}}/content/resources/diálogo bonjour.pdf"></iframe><img src="{{context_path}}/content/resources/diálogo bonjour.pdf" alt="" /></p>
+<p style="text-align: center;"></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778318453712-skq395nvp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Leeréis este diálogo y por parejas lo prepararéis y saldréis a representarlo</p>\n<p style=\"text-align: center;\"></p>\n<p><iframe width=\"1000\" height=\"500\" src=\"{{context_path}}/content/resources/diálogo bonjour.pdf\"></iframe><img src=\"{{context_path}}/content/resources/diálogo bonjour.pdf\" alt=\"\" /></p>\n<p style=\"text-align: center;\"></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+  <odeParentPageId>page-1778174784856-t0sgs7xy9</odeParentPageId>
+  <pageName>Estructuramos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estructuramos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778318788752-f60v69ioo</odeBlockId>
+      <blockName>Nacionalidad</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778318788752-f60v69ioo</odeBlockId>
+          <odeIdeviceId>idevice-1778318788750-37hneos3s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Añadimos una pregunta nueva a nuestra lista: </p>
+<p>Cuál es tu nacionalidad? quelle est ta nationalité? Je suis.... </p>
+<p>Contestamos y preguntamos a algún compañero.</p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778318788750-37hneos3s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Añadimos una pregunta nueva a nuestra lista: </p>\n<p>Cuál es tu nacionalidad? quelle est ta nationalité? Je suis.... </p>\n<p>Contestamos y preguntamos a algún compañero.</p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778319079132-9dknfjbuq</odeBlockId>
+      <blockName>Comprensión oral</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778319079132-9dknfjbuq</odeBlockId>
+          <odeIdeviceId>idevice-1778319079130-od475cz5t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Veamos de nuevo el video del primer día que entendemos ahora?</p>
+<p style="text-align: center;"><iframe width="300" height="150" src="https://www.youtube.com/embed/y8trQNgkVPk?t=2s" allowfullscreen="allowfullscreen"></iframe></p>
+<p style="text-align: center;"></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319079130-od475cz5t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Veamos de nuevo el video del primer día que entendemos ahora?</p>\n<p style=\"text-align: center;\"><iframe width=\"300\" height=\"150\" src=\"https://www.youtube.com/embed/y8trQNgkVPk?t=2s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p style=\"text-align: center;\"></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778319281403-pdn4zd410</odeBlockId>
+      <blockName>Nuestro horario semanal</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778319281403-pdn4zd410</odeBlockId>
+          <odeIdeviceId>idevice-1778319281401-syvc838eq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a ver cómo tenemos organizada la semana, qué actividades hacéis cada día?</p>
+<p style="text-align: center;"><iframe width="300" height="150" src="https://www.youtube.com/embed/HqYzut8L8nQ?t=1s" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Nos preguntamos oralmente que hacemos los lunes, los martes....</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319281401-syvc838eq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a ver cómo tenemos organizada la semana, qué actividades hacéis cada día?</p>\n<p style=\"text-align: center;\"><iframe width=\"300\" height=\"150\" src=\"https://www.youtube.com/embed/HqYzut8L8nQ?t=1s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Nos preguntamos oralmente que hacemos los lunes, los martes....</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778319588955-2pcizqrb7</odeBlockId>
+      <blockName>Cuál es tu color preferido?</blockName>
+      <iconName>perform</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778319588955-2pcizqrb7</odeBlockId>
+          <odeIdeviceId>idevice-1778319588952-9nbb2s11i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nueva pregunta a nuestra libreta</p>
+<p>Quelle est ta couleur préféréé? Ma couleur préférée est ... Nos preguntamos entre compañeros</p>
+<p><iframe width="500" height="380" style="max-width: 100%;" src="https://wordwall.net/es/embed/1858db89b2b74638864090da7390596b?themeId=1&amp;templateId=46&amp;fontStackId=0" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319588952-9nbb2s11i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nueva pregunta a nuestra libreta</p>\n<p>Quelle est ta couleur préféréé? Ma couleur préférée est ... Nos preguntamos entre compañeros</p>\n<p><iframe width=\"500\" height=\"380\" style=\"max-width: 100%;\" src=\"https://wordwall.net/es/embed/1858db89b2b74638864090da7390596b?themeId=1&amp;templateId=46&amp;fontStackId=0\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778319821672-e144tad4i</odeBlockId>
+      <blockName>J&apos;aime je n&apos;aime pas</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778319821672-e144tad4i</odeBlockId>
+          <odeIdeviceId>idevice-1778319821670-6rz40orxd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nueva pregunta:  Qu'est ce que tu aimes? qu'est ce que tu n'aimes pas?</p>
+<p>j'aime....</p>
+<p>je n'aime pas</p>
+<p>Recortamos 2 corazones rojos y los pegamos en el cuaderno al abrir cada uno dentro tendremos que dibujar y escribir una cosa que nos gusta y otra que no nos gusta.</p>
+<p>Al finalizar nos lo preguntaremos oralmente </p>
+<p><iframe width="1000" height="500" src="{{context_path}}/content/resources/quest-ce-que-tu-n_aimes-pas_.pdf"></iframe></p>
+<p style="text-align: center;"></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778319821670-6rz40orxd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nueva pregunta:  Qu'est ce que tu aimes? qu'est ce que tu n'aimes pas?</p>\n<p>j'aime....</p>\n<p>je n'aime pas</p>\n<p>Recortamos 2 corazones rojos y los pegamos en el cuaderno al abrir cada uno dentro tendremos que dibujar y escribir una cosa que nos gusta y otra que no nos gusta.</p>\n<p>Al finalizar nos lo preguntaremos oralmente </p>\n<p><iframe width=\"1000\" height=\"500\" src=\"{{context_path}}/content/resources/quest-ce-que-tu-n_aimes-pas_.pdf\"></iframe></p>\n<p style=\"text-align: center;\"></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+      <odeBlockId>block-1778320598806-vq60p1x8e</odeBlockId>
+      <blockName>PRESENTACIÓN EN CANVA</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174867896-ob4e7kk5n</odePageId>
+          <odeBlockId>block-1778320598806-vq60p1x8e</odeBlockId>
+          <odeIdeviceId>idevice-1778320598804-6cygbun9r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para poder presentarnos bien a nuestros compañeros franceses vamos a realizar unas presentaciones en Canva.</p>
+<p>No podemos olvidar de poner todo lo aprendido y ponerlo bonito!</p>
+<p></p>
+<p>Bonjour...</p>
+<p>Je m'appelle..</p>
+<p>j'ai..... ans</p>
+<p>je suis......</p>
+<p>j'habite à.....</p>
+<p>Ma couleur préférée est .....</p>
+<p>J'aime...</p>
+<p>Je n'aime pas...</p>
+<p>Au revoir!</p>
+<p><a href="https://www.canva.com/" title="">CANVA</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778320598804-6cygbun9r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para poder presentarnos bien a nuestros compañeros franceses vamos a realizar unas presentaciones en Canva.</p>\n<p>No podemos olvidar de poner todo lo aprendido y ponerlo bonito!</p>\n<p></p>\n<p>Bonjour...</p>\n<p>Je m'appelle..</p>\n<p>j'ai..... ans</p>\n<p>je suis......</p>\n<p>j'habite à.....</p>\n<p>Ma couleur préférée est .....</p>\n<p>J'aime...</p>\n<p>Je n'aime pas...</p>\n<p>Au revoir!</p>\n<p><a href=\"https://www.canva.com/\" title=\"\">CANVA</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174902153-7w97vkiz5</odePageId>
+  <odeParentPageId>page-1778174784856-t0sgs7xy9</odeParentPageId>
+  <pageName>Aplicamos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aplicamos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Aplicamos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174902153-7w97vkiz5</odePageId>
+      <odeBlockId>block-1778321630200-z8whwo8jv</odeBlockId>
+      <blockName>Nos presentamos</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174902153-7w97vkiz5</odePageId>
+          <odeBlockId>block-1778321630200-z8whwo8jv</odeBlockId>
+          <odeIdeviceId>idevice-1778321630199-jnd31kk4g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Llego el día de conocer a nuestros compañeros del colegio español de París.</p>
+<p>Ahora sí podemos en práctica todo lo aprendido.</p>
+<p>Courage!!</p>
+<p><a href="https://meet.google.com/landing" title="">VIDEOLLAMADA</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778321630199-jnd31kk4g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Llego el día de conocer a nuestros compañeros del colegio español de París.</p>\n<p>Ahora sí podemos en práctica todo lo aprendido.</p>\n<p>Courage!!</p>\n<p><a href=\"https://meet.google.com/landing\" title=\"\">VIDEOLLAMADA</a></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174963710-1y1j9y4nk</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>EVALUAMOS LO APRENDIDO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUAMOS LO APRENDIDO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174963710-1y1j9y4nk</odePageId>
+      <odeBlockId>block-1778321175791-9o5jku7e1</odeBlockId>
+      <blockName>Qué hemos aprendido?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174963710-1y1j9y4nk</odePageId>
+          <odeBlockId>block-1778321175791-9o5jku7e1</odeBlockId>
+          <odeIdeviceId>idevice-1778321175778-bt9wpqzyo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a ver qué has aprendido:</p>
+<p>- Volverás a hacer el <a href="comenzamos.html" title="">cuestiorario</a> del primer día para darte cuenta de lo que conocías al principio y lo que conoces ahora.</p>
+<p>-También haréis esta <a href="https://docs.google.com/document/d/1yVkwp72H08eVv8VPG7gml6okUvF17dePS-BLfcxGy7I/edit?usp=sharing" title="">coevaluación</a> de vuestros compañeros en el momento de las exposiciones.</p>
+<p></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778321175778-bt9wpqzyo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a ver qué has aprendido:</p>\n<p>- Volverás a hacer el <a href=\"exe-node:page-1778174497434-rwnw57jrl\" title=\"\">cuestiorario</a> del primer día para darte cuenta de lo que conocías al principio y lo que conoces ahora.</p>\n<p>-También haréis esta <a href=\"https://docs.google.com/document/d/1yVkwp72H08eVv8VPG7gml6okUvF17dePS-BLfcxGy7I/edit?usp=sharing\" title=\"\">coevaluación</a> de vuestros compañeros en el momento de las exposiciones.</p>\n<p></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174963710-1y1j9y4nk</odePageId>
+      <odeBlockId>block-1778343172213-4rqez9qv0</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174963710-1y1j9y4nk</odePageId>
+          <odeBlockId>block-1778343172213-4rqez9qv0</odeBlockId>
+          <odeIdeviceId>idevice-1778343172212-otsl4stja</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Está es la rúbrica con la que valoraré vuestra presentación en Canva.</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1778343172212-otsl4stja%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22PRESENTACI%D3N%22%2C%22CONTENIDO%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Satisfactorio%22%2C%22insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20texto%20tiene%20buena%20presentaci%F3n%20en%20cuanto%20a%20variedad%20de%20elementos%20utilizados%20y%20a%20la%20buena%20elecci%F3n%20de%20la%20fuente%20y%20tama%F1o%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22El%20texto%20se%20lee%20con%20cierta%20dificultad.No%20varia%20demasiado%20los%20elementos%20y%20la%20fuente%20y%20el%20tama%F1o%20podrian%20ser%20mas%20legibles.%22%7D%2C%7B%22weight%22%3A%221%22%2C%22text%22%3A%22La%20presentacion%20es%20ilegible.%20Utiliza%20siempre%20los%20mismos%20elementos.%20%22%7D%5D%2C%5B%7B%22weight%22%3A%227%22%2C%22text%22%3A%22Demuestra%20mucho%20conocimiento%20del%20tema%20trabajado%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22Demuestra%20un%20buen%20conocimiento%20del%20tema%20trabajado%2C%20aunque%20le%20faltan%20algunos%20datos.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Demuestra%20poco%20conocimiento%20del%20tema%20trabajado%20y/o%20el%20contenido%20no%20es%20concreto.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22PRESENTACI%D3N%22%2C%22CONTENIDO%22%5D%2C%22scores%22%3A%5B%22Excelente%22%2C%22Satisfactorio%22%2C%22insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20texto%20tiene%20buena%20presentaci%F3n%20en%20cuanto%20a%20variedad%20de%20elementos%20utilizados%20y%20a%20la%20buena%20elecci%F3n%20de%20la%20fuente%20y%20tama%F1o%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22El%20texto%20se%20lee%20con%20cierta%20dificultad.No%20varia%20demasiado%20los%20elementos%20y%20la%20fuente%20y%20el%20tama%F1o%20podrian%20ser%20mas%20legibles.%22%7D%2C%7B%22weight%22%3A%221%22%2C%22text%22%3A%22La%20presentacion%20es%20ilegible.%20Utiliza%20siempre%20los%20mismos%20elementos.%20%22%7D%5D%2C%5B%7B%22weight%22%3A%227%22%2C%22text%22%3A%22Demuestra%20mucho%20conocimiento%20del%20tema%20trabajado%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22Demuestra%20un%20buen%20conocimiento%20del%20tema%20trabajado%2C%20aunque%20le%20faltan%20algunos%20datos.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22Demuestra%20poco%20conocimiento%20del%20tema%20trabajado%20y/o%20el%20contenido%20no%20es%20concreto.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3EEst%E1%20es%20la%20r%FAbrica%20con%20la%20que%20valorar%E9%20vuestra%20presentaci%F3n%20en%20Canva.%3C/p%3E%22%2C%22visible-info%22%3Atrue%2C%22i18n%22%3A%7B%22rubric%22%3A%22Rubric%22%2C%22activity%22%3A%22Activity%22%2C%22name%22%3A%22Name%22%2C%22date%22%3A%22Date%22%2C%22score%22%3A%22Score%22%2C%22notes%22%3A%22Notes%22%2C%22download%22%3A%22Download%22%2C%22msgDelete%22%3A%22Are%20you%20sure%20you%20want%20clear%20all%20form%20fields%3F%22%2C%22reset%22%3A%22Reset%22%2C%22print%22%3A%22Print%22%2C%22apply%22%3A%22Apply%22%2C%22newWindow%22%3A%22New%20Window%22%2C%22msgEndGameScore%22%3A%22Please%20complete%20the%20rubric%20before%20saving%20your%20score.%22%2C%22msgScoreScorm%22%3A%22The%20score%20can%27t%20be%20saved%20because%20this%20page%20is%20not%20part%20of%20a%20SCORM%20package.%22%2C%22msgOnlySaveScore%22%3A%22You%20can%20only%20save%20the%20score%20once%21%22%2C%22msgYouScore%22%3A%22Your%20score%22%2C%22msgOnlySaveAuto%22%3A%22Your%20score%20will%20be%20saved%20after%20each%20change.%20You%20can%20only%20complete%20once.%22%2C%22msgSaveAuto%22%3A%22Your%20score%20will%20be%20automatically%20saved%20after%20each%20change.%22%2C%22msgSeveralScore%22%3A%22You%20can%20save%20the%20score%20as%20many%20times%20as%20you%20want%22%2C%22msgYouLastScore%22%3A%22The%20last%20score%20saved%20is%22%2C%22msgActityComply%22%3A%22You%20have%20already%20done%20this%20activity.%22%2C%22msgPlaySeveralTimes%22%3A%22You%20can%20do%20this%20activity%20as%20many%20times%20as%20you%20want%22%2C%22msgScore%22%3A%22Score%22%2C%22msgWeight%22%3A%22Weight%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><ul class="exe-rubrics-strings"><li class="rubric">Rubric</li><li class="activity">Activity</li><li class="name">Name</li><li class="date">Date</li><li class="score">Score</li><li class="notes">Notes</li><li class="download">Download</li><li class="msgDelete">Are you sure you want clear all form fields?</li><li class="reset">Reset</li><li class="print">Print</li><li class="apply">Apply</li><li class="newWindow">New Window</li><li class="msgEndGameScore">Please complete the rubric before saving your score.</li><li class="msgScoreScorm">The score can&#39;t be saved because this page is not part of a SCORM package.</li><li class="msgOnlySaveScore">You can only save the score once!</li><li class="msgYouScore">Your score</li><li class="msgOnlySaveAuto">Your score will be saved after each change. You can only complete once.</li><li class="msgSaveAuto">Your score will be automatically saved after each change.</li><li class="msgSeveralScore">You can save the score as many times as you want</li><li class="msgYouLastScore">The last score saved is</li><li class="msgActityComply">You have already done this activity.</li><li class="msgPlaySeveralTimes">You can do this activity as many times as you want</li><li class="msgScore">Score</li><li class="msgWeight">Weight</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3EEst%E1%20es%20la%20r%FAbrica%20con%20la%20que%20valorar%E9%20vuestra%20presentaci%F3n%20en%20Canva.%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778174992021-dacpjshn4</odePageId>
+  <odeParentPageId>page-1778174422507-lkmsb2d0v</odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778174992021-dacpjshn4</odePageId>
+      <odeBlockId>block-1778323269167-s3nlosxz9</odeBlockId>
+      <blockName>Autoría</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174992021-dacpjshn4</odePageId>
+          <odeBlockId>block-1778323269167-s3nlosxz9</odeBlockId>
+          <odeIdeviceId>idevice-1778323269164-g8dkyftx1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este REA ha sido realizado por Ana Varas Alonso.</p>
+<p><span style="font-size: 10pt;">*La portadas del cuaderno pertenecen a:</span></p>
+<p><span style="font-size: 10pt;">La mademoiselle du FLE</span></p>
+<p><span style="font-size: 10pt;">*La ficha de trabajo les salutations informelles pertenecen a:</span></p>
+<p><span style="font-size: 10pt;">TICs en FLE/Le blog-FLE de Mª José</span></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778323269164-g8dkyftx1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este REA ha sido realizado por Ana Varas Alonso.</p>\n<p><span style=\"font-size: 10pt;\">*La portadas del cuaderno pertenecen a:</span></p>\n<p><span style=\"font-size: 10pt;\">La mademoiselle du FLE</span></p>\n<p><span style=\"font-size: 10pt;\">*La ficha de trabajo les salutations informelles pertenecen a:</span></p>\n<p><span style=\"font-size: 10pt;\">TICs en FLE/Le blog-FLE de Mª José</span></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174992021-dacpjshn4</odePageId>
+      <odeBlockId>block-1778324103900-5rx0x50u7</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174992021-dacpjshn4</odePageId>
+          <odeBlockId>block-1778324103900-5rx0x50u7</odeBlockId>
+          <odeIdeviceId>idevice-1778324103897-quv6iucyb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este REA ha sido elaborado como producto final del Curso de Competencia Digital B2, en el que se nos proponía crear y generar una propuesta didáctica utilizando diferentes herramientasdigitales para finalmente volcarlas en eXelearning.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778324103897-quv6iucyb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este REA ha sido elaborado como producto final del Curso de Competencia Digital B2, en el que se nos proponía crear y generar una propuesta didáctica utilizando diferentes herramientasdigitales para finalmente volcarlas en eXelearning.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174992021-dacpjshn4</odePageId>
+      <odeBlockId>block-1778324357118-ksqpikww8</odeBlockId>
+      <blockName>Licencias de uso</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174992021-dacpjshn4</odePageId>
+          <odeBlockId>block-1778324357118-ksqpikww8</odeBlockId>
+          <odeIdeviceId>idevice-1778324357117-lgkklob4j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Obra publicada con Licencia creative commons: attribution - share alike 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778324357117-lgkklob4j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Obra publicada con Licencia creative commons: attribution - share alike 4.0</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778174992021-dacpjshn4</odePageId>
+      <odeBlockId>block-1778325029815-1wfam47vj</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778174992021-dacpjshn4</odePageId>
+          <odeBlockId>block-1778325029815-1wfam47vj</odeBlockId>
+          <odeIdeviceId>idevice-1778325029815-tgj0kuuhz</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>General information about this educational resource</caption>
+<tbody>
+<tr>
+<th>Title</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">BONJOUR LES AMIS!</span></td>
+</tr>
+<tr>
+<th>Description</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description"> En esta situación de aprendizaje iniciamos al alumnado en el aprendizaje del francés, partiendo de los símbolos y cultura francesa, aprendiendo el vocabulario básico para presentarse y poder mantener una conversación inicial con una persona francófona.Nuestra tarea final consistirá en presentarnos y dialogar con alumnos franco españoles del colegio español de París.
+</span></td>
+</tr>
+<tr>
+<th>Authorship</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">ANA VARAS ALONSO</span></td>
+</tr>
+<tr>
+<th>License</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">This content was created with <a href="https://exelearning.net/">eXeLearning</a>, your free and open source editor to create educational resources.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#1a1919;">Descargar el fichero</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
